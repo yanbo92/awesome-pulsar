@@ -73,6 +73,7 @@ Other clients:
 - [Pulsar Manager](https://github.com/streamnative/pulsar-manager): A web-based GUI management tool for managing and monitoring Pulsar.
 - [Pulsar Express](https://github.com/bbonnin/pulsar-express): A simple web interface for Apache Pulsar, it is developed with [Nuxt.js](https://nuxtjs.org/) by [Bruno Bonnin](https://github.com/bbonnin).
 - [Pulsar Dashboard](http://pulsar.apache.org/docs/en/administration-dashboard/): A web application that enables users to monitor the current stats of all topics in the tabular form.
+- [TopicConsole](https://github.com/yanbo92/topicconsole): A lightweight cross-platform desktop client for browsing, observing, consuming, producing, and exporting Apache Pulsar messages.
 
 ### Monitoring
 
